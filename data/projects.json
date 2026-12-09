@@ -124,6 +124,10 @@
         "SCPI",
         "MAT / TXT / CSV"
       ],
+      "license": {
+        "spdx": "MIT",
+        "url": "https://github.com/lishehao/auto-load-off-test/blob/main/LICENSE"
+      },
       "numbers": [
         {
           "text": "3,100+ lines I wrote for the 2025 version",
