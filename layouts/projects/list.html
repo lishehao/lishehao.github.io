@@ -11,10 +11,10 @@
   <article class="room-card" style="--room:{{ .palette.room | safeCSS }};--room-ink:{{ .palette.ink | safeCSS }}">
     <div>
       <div class="room-card__kicker">{{ .kicker }}</div>
-      <h2>{{ .name }}</h2>
+      <h2{{ if gt (len .name) 14 }} class="room-card__title--long"{{ end }}>{{ replace .name "-" "-⁠" }}</h2>
       <p>{{ if $zh }}{{ .site.summary_zh }}{{ else }}{{ .one_liner }}{{ end }}</p>
       {{- if not (hasPrefix .who_wrote_the_code "TODO") }}<p class="room-card__who">{{ .who_wrote_the_code }}</p>{{ end }}
-      <p class="room-card__stack">{{ delimit .stack " · " }}</p>
+      <p class="room-card__stack">{{ delimit .stack " · " }}{{ with .license }} · <a href="{{ .url }}" rel="noopener">{{ .spdx }} {{ if $zh }}许可{{ else }}license{{ end }}</a>{{ end }}</p>
       <div class="room-card__links">
         {{- with .links.case_study }}<a href="{{ if $zh }}{{ replace . "https://lishehao.github.io/" "/zh/" }}{{ else }}{{ replace . "https://lishehao.github.io" "" }}{{ end }}">{{ if $zh }}项目介绍{{ else }}Case study{{ end }}</a>{{ end }}
         <a href="{{ .links.repo }}" rel="noopener">GitHub</a>

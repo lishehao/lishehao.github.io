@@ -63,6 +63,7 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
   background:var(--room);color:var(--room-ink);box-shadow:12px 14px 0 color-mix(in srgb,var(--room),black 12%)}
 .room-card__kicker{font:italic 400 1.05rem "Source Serif 4",Georgia,serif;opacity:.9}
 .room-card h2{font:400 clamp(2rem,4.6vw,3rem)/1 "Anton",Impact,sans-serif;margin:.25em 0 .35em;color:var(--room-ink)}
+.room-card h2.room-card__title--long{font-size:clamp(1.8rem,7.2vw,2.3rem);overflow-wrap:normal}
 .room-card p{margin:0 0 .9em;font-size:1rem;line-height:1.55}
 .room-card__who{font-size:.9rem!important;opacity:.9}
 .room-card__links{display:flex;flex-wrap:wrap;gap:8px 18px;font-weight:600;font-size:.95rem}
@@ -71,7 +72,8 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
 .room-card__shot{display:block;padding:10px;background:color-mix(in srgb,var(--room),white 22%)}
 .room-card__shot img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
 .room-card__stack{font-size:.82rem!important;letter-spacing:.03em;opacity:.85}
-@media(max-width:760px){.room-card{grid-template-columns:1fr;padding:18px}.post-single .post-header{margin:0 0 24px;padding:20px}}
+.room-card__stack a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+@media(max-width:760px){.room-card{grid-template-columns:1fr;padding:18px;box-shadow:6px 7px 0 color-mix(in srgb,var(--room),black 12%);margin-right:6px}.post-single .post-header{margin:0 0 24px;padding:20px}}
 
 /* Footer: a strip of the planet's ground */
 .footer{position:relative;padding-top:64px;color:var(--ink);font-size:13px}

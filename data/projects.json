@@ -18,6 +18,10 @@
         "Playwright",
         "JSON check language"
       ],
+      "license": {
+        "spdx": "MIT",
+        "url": "https://github.com/lishehao/clinic-inbox-checks/blob/main/LICENSE"
+      },
       "numbers": [
         {
           "text": "60 recorded runs on 12 synthetic tasks",
@@ -223,6 +227,10 @@
         "Python",
         "SQLite"
       ],
+      "license": {
+        "spdx": "MIT",
+        "url": "https://github.com/lishehao/RPG_Demo/blob/main/LICENSE"
+      },
       "numbers": [
         {
           "text": "12-turn stories",
@@ -316,6 +324,10 @@
         "three.js",
         "Vite"
       ],
+      "license": {
+        "spdx": "MIT",
+        "url": "https://github.com/lishehao/batch-lab/blob/main/LICENSE"
+      },
       "numbers": [],
       "limits": "A teaching model with an illustrative timing rule, not a benchmark of a GPU or language model.",
       "links": {

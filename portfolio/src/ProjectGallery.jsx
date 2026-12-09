@@ -106,7 +106,7 @@ function GalleryRoom({project, index, lang}) {
         {project.features.map(feature =>
           <details key={feature[0]}><summary>{feature[languageIndex]}</summary><p>{feature[2 + languageIndex]}</p></details>
         )}
-        <small>{project.stack}</small>
+        <small>{project.stack}{project.license && <> · <a href={project.license.url} target="_blank" rel="noopener noreferrer">{project.license.spdx} {zh ? '许可' : 'license'}</a></>}</small>
         {project.illustration && <img className="gallery-room__keeper" src={project.illustration.src}
           width={project.illustration.width} height={project.illustration.height} alt="" loading="lazy" decoding="async" />}
       </div>

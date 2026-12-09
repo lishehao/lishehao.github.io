@@ -125,3 +125,17 @@ A GitHub Actions build workflow is also included now. It builds the site from so
 - `.hugo_build.lock` and local preview artifacts should never be committed.
 - `themes/PaperMod/` is tracked directly in this repository, not as a submodule.
 - If you change URLs or custom metadata, update `hugo.toml` first.
+
+## License
+
+The site's code (templates, styles, scripts and the `portfolio/` app) is under the
+[MIT License](./LICENSE).
+
+These are not covered by it:
+
+- Writing, the resume, photos, illustrations, the Pocket Planet character art and
+  demo videos: © Shehao Li, all rights reserved.
+- `themes/PaperMod/`: MIT, see [its license](./themes/PaperMod/LICENSE).
+- Fonts in `static/fonts/` (Anton, Figtree, Source Serif 4): SIL Open Font License 1.1.
+
+Each project keeps its own license in its repository; `data/projects.json` records it.

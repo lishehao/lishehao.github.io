@@ -150,6 +150,7 @@
 .gallery-room__details summary { cursor: pointer; min-height: 44px; align-content: center; line-height: 1.5; }
 .gallery-room__details p { margin: 0 0 8px; line-height: 1.65; }
 .gallery-room__details > small { grid-column: 1 / 4; opacity: .8; font-size: 12px; }
+.gallery-room__details > small a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .gallery-room__keeper {
   grid-column: 4;
   grid-row: 1 / span 2;

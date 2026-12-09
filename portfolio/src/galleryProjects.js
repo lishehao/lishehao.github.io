@@ -9,5 +9,5 @@ export const galleryProjects=[...data.projects].sort((a,b)=>a.order-b.order).map
  video:p.site.video,videoWebm:p.site.video_webm,poster:p.site.poster,illustration:p.site.illustration,
  repository:p.links.repo,live:p.links.live||p.links.reviewer_demo,
  note:p.site.note,steps:p.site.steps,features:p.site.features,
- stack:p.stack.join(' · '),caseStudy:Boolean(p.links.case_study),
+ stack:p.stack.join(' · '),license:p.license,caseStudy:Boolean(p.links.case_study),
 }));
