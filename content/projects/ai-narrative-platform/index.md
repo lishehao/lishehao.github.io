@@ -2,8 +2,10 @@
 title: "Tiny Stories"
 displayTitle: "Tiny Stories"
 summary: "An interactive story system I designed in 2026: one premise becomes a 12-turn story with a player role, an advisor that cannot change the story, persistent sessions, replay, and a reviewer view."
-tags: ["Interactive Story", "LLM Runtime", "Replay", "Product Design"]
+tags: []
 weight: 8
+draft: true
+hideFromProjects: true
 featured: true
 previewTone: "ember"
 visual: "rpg"
