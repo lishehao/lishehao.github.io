@@ -1,8 +1,8 @@
 ---
 title: "Tiny Stories"
 displayTitle: "Tiny Stories"
-summary: "2026 年我用 coding agent 做的互动故事系统：一个故事前提会变成 12 回合的故事，有玩家身份、不能改动故事的顾问、可持久化的会话、回放和 reviewer 视图。"
-tags: ["FastAPI", "React", "TypeScript", "SQLite", "AI Engineering"]
+summary: "2026 年我设计的互动故事系统：一个故事前提会变成 12 回合的故事，有玩家身份、不能改动故事的顾问、可持久化的会话、回放和 reviewer 视图。"
+tags: ["Interactive Story", "LLM Runtime", "Replay", "Product Design"]
 weight: 8
 featured: true
 previewTone: "ember"
@@ -18,9 +18,9 @@ metrics:
 
 Tiny Stories 想回答一个问题：大模型生成的故事，能不能像一个设计好的游戏流程，而不是一个聊天机器人？玩家输入一个故事前提，系统生成角色、带私人目标的玩家身份和开场，然后进入 12 回合的故事：每回合可以从几个选项里选，也可以自由写一个行动。结局根据这一局的历史生成，结束的一局可以回放。
 
-## 怎么做的
+## 怎么运作
 
-2026 年我用 coding agent 构建了它：前端是 React，后端是 FastAPI/Python。
+我围绕故事状态来设计运行时：哪些会保存下来，模型能改什么，reviewer 能看到什么。
 
 - **类型化 API 契约。** 后端用 Pydantic 模型，前端用对应的 TypeScript 类型。
 - **会话可持久化。** 故事模板、会话和消息记录存在 SQLite 里，会话会保存下来，结束的一局可以回放。
@@ -31,13 +31,6 @@ Tiny Stories 想回答一个问题：大模型生成的故事，能不能像一�
 ## 状态
 
 Tiny Stories 是作品集项目，不是经过验证的消费级产品。游玩流程是通的，但玩家愿不愿意重玩、分享结果，还没有得到验证。
-
-## 技术栈
-
-- React（TypeScript）
-- FastAPI（Python）
-- Pydantic
-- SQLite
 
 ## 链接
 

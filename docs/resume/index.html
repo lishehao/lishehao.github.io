@@ -207,7 +207,7 @@
     <div class="lang"><a href="/resume/zh/">中文</a></div>
     <div class="header">
       <div class="name">Shehao Li</div>
-      <div class="role">Mathematics-Computer Science, UC San Diego</div>
+      <div class="role">Mathematics-Computer Science, UC San Diego ｜ Agent evaluation and reliability</div>
       <div class="contact">
         <a href="mailto:lishehao@gmail.com">lishehao@gmail.com</a> ｜ <a href="https://github.com/lishehao">github.com/lishehao</a> ｜ <a href="https://lishehao.github.io/">lishehao.github.io</a>
       </div>
@@ -231,9 +231,11 @@
           <div class="title">UC San Diego ｜ Undergraduate Researcher</div>
           <div class="meta">San Diego, CA ｜ Oct 2026 to present</div>
         </div>
+        <div class="sub">A lab that builds AI-agent benchmarks from each user's own history with agents</div>
         <ul>
-          <li>Lab project that builds AI-agent benchmarks from each user's own history with agents; I set direction, review plans, and direct coding agents.</li>
-          <li>Made it find commands Codex never reported by reading its session file before scoring; 9 of the 43 changes in release v0.28.0 are mine.</li>
+          <li>Found that Codex runs whose first command the sandbox blocked were still being scored, because Codex reports a command only once it starts; made the app read Codex's session file, which records what the agent asked to run, when Codex reported no command.</li>
+          <li>Settled with another lab member when a command counts as blocked; replaying 18 of my own runs, the 8 with a broken sandbox are no longer scored and the 10 healthy ones still are. 9 of the 43 changes in release v0.28.0 are mine.</li>
+          <li>One of two annotators labeling a 400-prompt gold set.</li>
         </ul>
       </div>
       <div class="entry">
@@ -243,46 +245,21 @@
         </div>
         <div class="sub">An AI startup in Shanghai</div>
         <ul>
-          <li>Proposed an idea-finding tool instead of the requested trend monitor after asking operators where their time went; the company estimates the tool cut 3 operators' daily research from 1 to 2 hours to about 15 minutes.</li>
-          <li>Built it with coding agents in inspectable stages adapted from a colleague's workflow (an LLM wrote long-tail keywords; code searched platforms via data APIs), with a search direction operators could change daily.</li>
-          <li>Judged several hundred run logs of the company's GUI agent; reported about 20 to 30 runs whose final result looked fine while the log showed a problem, such as in-app search on only 2 of 5 required platforms.</li>
-          <li>Built out the team's basic log evaluation into a more complete automated pipeline that reads each action as the change between screens before and after it, and scores runs overall, by trajectory, and per checkpoint.</li>
+          <li>Built the evaluation pipeline for the company's GUI agent, reading each action as the change between the screens before and after it; judged several hundred run logs and reported about 20 to 30 runs whose result looked fine while the log showed a problem, such as in-app search on only 2 of 5 required platforms. Fixes for failures my checks found shipped in OpenGUI, the company's later public release.</li>
+          <li>Traced a companion character that took over the user's tastes (written to dislike coffee, it said "Coffee, of course, same as you") to a prompt where character and user facts had no owner; rebuilt memory in labeled parts for character, user, and scene. On 12 trap conversations written with a product colleague, each run 3 times, passes rose from 4 to 9.</li>
+          <li>Proposed a topic-finding tool for the content operators instead of the requested trend monitor; after it tied every account to a trending World Cup story, rebuilt it in checkable stages (a language model writes keywords, a script searches, operators choose at each step). The company estimates it cut 3 operators' daily research from 1 to 2 hours to about 15 minutes.</li>
         </ul>
       </div>
       <div class="entry">
         <div class="row">
-          <div class="title">Intalight ｜ Technical Product Intern</div>
+          <div class="title">Intalight ｜ Software Engineering Intern</div>
           <div class="meta">Shanghai, China ｜ Jul 2025 to Sep 2025</div>
         </div>
         <div class="sub">An ophthalmic-imaging company</div>
         <ul>
-          <li>Sole developer of a Python/Tkinter bench program (3,100+ lines I wrote) built to replace hand-edited scripts: it steps a signal generator, captures each response on an oscilloscope, and computes gain and phase.</li>
-          <li>Made it read back settings and warn when one was out of tolerance, since an instrument could accept a setting yet silently do something else; ran acquisition on a worker thread with queues and stop events.</li>
-          <li>Test engineers tested it on instruments before company engineers used it; open-sourced with permission as <a href="https://github.com/lishehao/auto-load-off-test/tree/v0.1.0">Auto-Load-off-Test</a>. In 2026 a coding agent restructured it as I specified, adding 168 hardware-free tests.</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="section">
-      <div class="section-title">Projects</div>
-      <div class="entry">
-        <div class="row">
-          <div class="title"><a href="https://github.com/lishehao/clinic-inbox-checks">Clinic Inbox Checks</a></div>
-          <div class="meta">Python, Flask, Playwright ｜ Oct 2026</div>
-        </div>
-        <ul>
-          <li>Designed a simulated clinic inbox where an AI agent works patient messages under a 10-rule policy; checks read the server's event log and stored state, not the agent's report. Coding agents wrote most of the code.</li>
-          <li>Recorded 60 agent runs on 12 synthetic tasks; in the two tasks where a routing save fails silently while the screen says “saved,” the agent reopened the message and saved again in all 10 runs.</li>
-          <li>Compared checks written in advance with checks a second model generated from the same policy: verdicts matched on 54 of 60 runs, and I traced all 6 flags to 2 faulty checks, one of each kind.</li>
-        </ul>
-      </div>
-      <div class="entry">
-        <div class="row">
-          <div class="title"><a href="https://github.com/lishehao/RPG_Demo">Tiny Stories</a></div>
-          <div class="meta">React, FastAPI, SQLite ｜ 2026</div>
-        </div>
-        <ul>
-          <li>Built an interactive story system with coding agents: one premise becomes a 12-turn story of choices or free actions, with saved sessions, replay, and a reviewer view of each turn's state.</li>
+          <li>Sole developer of a Python/Tkinter bench program (3,100+ lines I wrote) that replaced hand-edited scripts: it steps a signal generator, captures each response on an oscilloscope, and computes gain and phase.</li>
+          <li>Found that the generator quietly stopped at its maximum frequency and returned no error; made the program read back four settings, warn when one was off, and end the sweep if the frequency was wrong. Acquisition runs on a worker thread with queues and a stop event.</li>
+          <li>Test engineers tested it on instruments before the company's engineers used it; open-sourced with permission as <a href="https://github.com/lishehao/auto-load-off-test/tree/v0.1.0">Auto-Load-off-Test</a> (tag v0.1.0).</li>
         </ul>
       </div>
     </div>
@@ -302,11 +279,32 @@
     </div>
 
     <div class="section">
+      <div class="section-title">Projects</div>
+      <div class="entry">
+        <div class="row">
+          <div class="title">Whose preference is it? ｜ Follow-up study on character memory</div>
+          <div class="meta">2026, in progress</div>
+        </div>
+        <ul>
+          <li>Testing the cause behind the coffee failure on three public models with scripted conversations: whether naming the owner of each fact in a character's profile stops the character from claiming the user's tastes. A human check of the automated judge is under way.</li>
+        </ul>
+      </div>
+      <div class="entry">
+        <div class="row">
+          <div class="title"><a href="https://github.com/lishehao/RPG_Demo">Tiny Stories</a> ｜ Interactive story system</div>
+          <div class="meta">2026</div>
+        </div>
+        <ul>
+          <li>Designed a story runtime in which one premise becomes a 12-turn story of choices or free actions, with saved sessions, replay, and a reviewer view of the state behind each turn; an advisor can read a run but cannot change the story.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section">
       <div class="section-title">Skills</div>
       <div class="skills inline-block"><strong>Languages:</strong> Python, Java, C, C++</div>
-      <div class="skills inline-block"><strong>Frameworks and libraries:</strong> FastAPI, React, Playwright, Tkinter, NumPy</div>
-      <div class="skills inline-block"><strong>Data and infrastructure:</strong> PostgreSQL, SQLite, MySQL, Docker, Git, GitHub Actions, AWS, Azure</div>
-      <div class="skills inline-block"><strong>AI systems:</strong> tool calling, structured outputs, retrieval and embeddings, agent evaluation (trajectory and checkpoint scoring, LLM-as-judge)</div>
+      <div class="skills inline-block"><strong>Tools:</strong> FastAPI, Playwright, Tkinter, PyVISA/SCPI, NumPy, PostgreSQL, SQLite, MySQL, Docker, Git, GitHub Actions, AWS, Azure</div>
+      <div class="skills inline-block"><strong>AI systems:</strong> agent evaluation (log and trajectory checks, checkpoint scoring, LLM-as-judge), tool calling, structured outputs, retrieval and embeddings</div>
     </div>
   </div>
 </body>

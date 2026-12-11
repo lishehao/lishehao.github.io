@@ -1,3 +1,21 @@
+# Experience-first homepage (2026-12-11)
+
+User asked to bring the site in line with his application essays.
+
+- Hero title is now SHEHAO LI, with a one-line description and a pinned "Now" note.
+  The scene, snake and controls are unchanged.
+- New Experience section (src/FieldNotes.jsx, src/fieldNotes.js) between the
+  hero and the projects: the lab, DMYH (three stories), Intalight and CSE 3,
+  plus the follow-up memory study marked as in progress, with no results yet.
+  The same facts are on /about/ and /resume/.
+- Clinic Inbox Checks taken off the homepage, Projects page, About and resume
+  at the user's request; its case study pages are drafts (data/projects.json
+  `not_on_site`).
+- Removed wording about who or what wrote code, React, and the 2026
+  restructuring of Auto-Load-off-Test; Auto-Load-off-Test links to tag v0.1.0.
+- Intalight title: Software Engineering Intern (user's word, 2026-11-20).
+- Pre-change commit: d65177f.
+
 # Clinic Inbox Checks (2026-10-22)
 
 User asked to publish the clinic inbox project alongside his applications.

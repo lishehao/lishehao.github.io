@@ -1,0 +1,70 @@
+/* Experience: a ledger of field notes on the same yellow paper as the planet's ground. */
+.field-notes{position:relative;z-index:2;margin-top:-65svh;padding:clamp(56px,7vw,112px) 5vw clamp(64px,8vw,120px);color:#36213f;
+ background:#f5d78c url('./pocket/assets/yellow-paper-v1.webp') center/650px;scroll-margin-top:0;outline-offset:-6px}
+.field-notes__head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,26rem);align-items:end;gap:1rem 4vw;border-bottom:2px solid #36213f;padding-bottom:22px}
+.field-notes__kicker{grid-column:1/-1;margin:0 0 clamp(14px,2.2vw,34px);font:600 12px/1 'Figtree',sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.field-notes h2{margin:0;font:400 clamp(64px,11vw,176px)/.86 'Anton',sans-serif;letter-spacing:-.025em;transform:scaleY(1.18);transform-origin:bottom left}
+.field-notes__lede{margin:0 0 .4rem;font:italic 400 clamp(19px,1.9vw,27px)/1.3 'Source Serif 4',Georgia,serif}
+
+.field-quote{position:relative;margin:clamp(40px,6vw,88px) auto;max-width:980px;padding:clamp(28px,4vw,52px) clamp(24px,5vw,72px);background:#fff8e4;color:#36213f;
+ box-shadow:0 1px 0 #36213f22,10px 12px 0 #36213f;border:1.5px solid #36213f;transform:rotate(-.6deg)}
+.field-quote::before{content:'';position:absolute;top:-14px;left:50%;width:132px;height:28px;margin-left:-66px;background:#f2b6a0cc;transform:rotate(2deg);box-shadow:0 1px 2px #0002}
+.field-quote p{margin:0;font:400 clamp(36px,5.6vw,84px)/1.02 'Source Serif 4',Georgia,serif;letter-spacing:-.035em}
+.field-quote em{font-style:italic;color:#b3412a}
+.field-quote footer{margin-top:18px;font:600 12px/1.3 'Figtree',sans-serif;letter-spacing:.12em;text-transform:uppercase;opacity:.75}
+
+.field-notes__list{list-style:none;margin:0;padding:0;counter-reset:entry}
+.field-entry{display:grid;grid-template-columns:minmax(14rem,.78fr) minmax(0,2fr);gap:clamp(24px,4vw,72px);padding:clamp(36px,5vw,64px) 0;border-top:1px solid #36213f55;scroll-margin-top:24px}
+.field-entry:first-child{border-top:0}
+.field-entry__meta{position:relative;align-self:start;position:sticky;top:24px}
+.field-entry__year{display:block;font:400 clamp(56px,7vw,104px)/.8 'Anton',sans-serif;color:transparent;-webkit-text-stroke:1.5px #36213f;letter-spacing:-.02em;margin-bottom:14px}
+.field-entry h3{margin:0;font:400 clamp(30px,3.4vw,50px)/1 'Anton',sans-serif;letter-spacing:-.01em}
+.field-entry__role{margin:8px 0 0;font:italic 500 clamp(17px,1.5vw,21px)/1.25 'Source Serif 4',Georgia,serif}
+.field-entry__when{display:inline-block;margin:12px 0 0;padding:4px 10px;border:1px solid #36213f;font:600 12px/1.2 'Figtree',sans-serif;letter-spacing:.08em;text-transform:uppercase;background:#fff8e480}
+.field-entry__context{margin:14px 0 0;max-width:22rem;font:400 15px/1.5 'Figtree',sans-serif;opacity:.86}
+.field-entry__keeper{display:block;width:min(100%,250px);height:auto;margin-top:22px}
+
+.field-entry__stories{display:grid;gap:clamp(18px,2.4vw,28px)}
+.field-story{position:relative;padding:clamp(22px,2.6vw,34px) clamp(22px,3vw,40px) clamp(22px,2.6vw,30px);background:#fffaf0;border:1.5px solid #36213f;box-shadow:6px 7px 0 #36213f;
+ background-image:repeating-linear-gradient(to bottom,transparent 0 31px,#7c9cc433 31px 32px);background-position:0 18px}
+.field-story__number{position:absolute;top:-17px;right:22px;padding:3px 10px;background:#36213f;color:#fff0ce;font:400 22px/1 'Anton',sans-serif;letter-spacing:.04em}
+.field-story h4{margin:0 0 12px;font:500 clamp(24px,2.4vw,34px)/1.1 'Source Serif 4',Georgia,serif;letter-spacing:-.02em;max-width:34ch}
+.field-story>p{margin:0;font:400 clamp(16px,1.25vw,18px)/1.62 'Figtree',sans-serif;max-width:68ch;color:#3d2a45}
+.field-story__stamps{list-style:none;display:flex;flex-wrap:wrap;gap:10px 12px;margin:20px 0 0;padding:0}
+.field-story__stamps li{transform:rotate(var(--tilt,0deg));padding:6px 12px;border:2px solid #b3412a;color:#b3412a;font:700 12.5px/1.2 'Figtree',sans-serif;letter-spacing:.06em;text-transform:uppercase;
+ background:radial-gradient(circle at 30% 40%,#b3412a0d,transparent 60%);border-radius:3px;mix-blend-mode:multiply}
+.field-story__link{display:inline-flex;align-items:center;min-height:44px;margin-top:10px;color:inherit;font:italic 500 17px 'Source Serif 4',Georgia,serif;text-underline-offset:4px}
+.field-entry__extra{margin:0;padding-left:4px;font:italic 400 17px/1.5 'Source Serif 4',Georgia,serif}
+
+.field-entry--dmyh .field-story:nth-child(2){margin-left:clamp(0px,3vw,48px)}
+.field-entry--dmyh .field-story:nth-child(3){margin-left:clamp(0px,1.5vw,24px)}
+
+.field-now{position:relative;max-width:820px;margin:clamp(40px,6vw,80px) 0 0 auto;padding:28px 32px 26px;background:#cfe0f5;border:1.5px dashed #36213f;transform:rotate(.7deg)}
+.field-now__tag{position:absolute;top:-14px;left:24px;margin:0;padding:4px 12px;background:#36213f;color:#fff0ce;font:700 12px/1.2 'Figtree',sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.field-now h3{margin:8px 0 10px;font:400 clamp(28px,3vw,42px)/1 'Anton',sans-serif}
+.field-now p{margin:0;font:400 17px/1.6 'Figtree',sans-serif;max-width:66ch}
+
+@media (max-width:860px){
+ .field-notes{padding-inline:6vw}
+ .field-notes__head{grid-template-columns:1fr}
+ .field-entry{grid-template-columns:1fr;gap:22px}
+ .field-entry__meta{position:relative;top:auto}
+ .field-entry__keeper{width:150px;margin:16px 0 0}
+ .field-entry--dmyh .field-story:nth-child(n){margin-left:0}
+ .field-quote{transform:none;box-shadow:6px 7px 0 #36213f}
+ .field-now{transform:none}
+}
+@media (max-width:760px){.field-notes{background-image:url('./pocket/assets/yellow-paper-v1-768.webp')}}
+
+@media (prefers-reduced-motion:no-preference){
+ .field-notes[data-reveal=ready] :is(.field-entry,.field-quote,.field-now):not(.is-entered){opacity:0;transform:translateY(18px)}
+ .field-notes[data-reveal=ready] .field-quote:not(.is-entered){transform:translateY(18px) rotate(-.6deg)}
+ .field-notes .is-entered{animation:field-in .55s cubic-bezier(.16,1,.3,1) both}
+ .field-notes .field-quote.is-entered{animation-name:field-in-quote}
+ .field-notes .field-entry.is-entered .field-story__stamps li{animation:stamp-in .38s cubic-bezier(.3,1.6,.5,1) both;animation-delay:calc(.25s + var(--n,0) * 70ms)}
+}
+@keyframes field-in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes field-in-quote{from{opacity:0;transform:translateY(18px) rotate(-.6deg)}to{opacity:1;transform:rotate(-.6deg)}}
+@keyframes stamp-in{from{opacity:0;transform:scale(1.35) rotate(var(--tilt,0deg))}to{opacity:1;transform:rotate(var(--tilt,0deg))}}
+.field-notes h2:lang(zh),.field-entry h3:lang(zh),.field-now h3:lang(zh){font-family:'Anton','PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-weight:800}
+.field-notes h2:lang(zh){transform:none;letter-spacing:.02em}

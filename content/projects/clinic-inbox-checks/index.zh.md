@@ -1,8 +1,10 @@
 ---
 title: "Clinic Inbox Checks"
 summary: "一个模拟的诊所收件箱：AI agent 按书面政策处理病人消息，读服务器自己记录的检查来判断每次运行有没有照做。2026 年 10 月我用 coding agent 构建。"
-tags: ["Python", "Flask", "Playwright", "AI Agents", "Evaluation"]
+tags: []
 weight: 6
+draft: true
+hideFromProjects: true
 ---
 
 {{< rawhtml >}}

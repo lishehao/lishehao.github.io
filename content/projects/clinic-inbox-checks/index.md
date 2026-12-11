@@ -1,8 +1,10 @@
 ---
 title: "Clinic Inbox Checks"
 summary: "A simulated clinic inbox where an AI agent handles patient messages under a written policy, and checks that read the server's own record decide whether each run followed it. I built it with coding agents in October 2026."
-tags: ["Python", "Flask", "Playwright", "AI Agents", "Evaluation"]
+tags: []
 weight: 6
+draft: true
+hideFromProjects: true
 ---
 
 {{< rawhtml >}}

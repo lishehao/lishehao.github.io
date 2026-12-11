@@ -1,5 +1,5 @@
 ---
 title: "Projects"
-summary: "Selected work: Clinic Inbox Checks, Auto-Load-off-Test, Tiny Stories and batch."
-description: "Four projects, each with a short demo, its code and who wrote what."
+summary: "Selected work: Auto-Load-off-Test, Tiny Stories and batch."
+description: "Three projects, each with a short demo and its code. For my research and internship work, see [About](/about/)."
 ---

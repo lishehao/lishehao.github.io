@@ -1,8 +1,8 @@
 ---
 title: "Tiny Stories"
 displayTitle: "Tiny Stories"
-summary: "An interactive story system I built with coding agents in 2026: one premise becomes a 12-turn story with a player role, an advisor that cannot change the story, persistent sessions, replay, and a reviewer view."
-tags: ["FastAPI", "React", "TypeScript", "SQLite", "AI Engineering"]
+summary: "An interactive story system I designed in 2026: one premise becomes a 12-turn story with a player role, an advisor that cannot change the story, persistent sessions, replay, and a reviewer view."
+tags: ["Interactive Story", "LLM Runtime", "Replay", "Product Design"]
 weight: 8
 featured: true
 previewTone: "ember"
@@ -18,9 +18,9 @@ metrics:
 
 Tiny Stories asks whether an LLM story generator can feel like a designed game loop instead of a chatbot. A player types one premise. The system builds a cast, a player role with a private objective, and an opening scene, then runs a 12-turn story in which the player picks from a few options or writes a free-form action. The ending is built from the history of that run, and a finished run can be replayed.
 
-## How it is built
+## How it works
 
-I built it in 2026 with coding agents: a React frontend and a FastAPI/Python backend.
+I designed the runtime around story state: what is kept, what the model may change, and what a reviewer can see.
 
 - **Typed API contracts.** Pydantic models on the backend, mirrored by TypeScript types in the frontend.
 - **Persistent sessions.** Story templates, sessions, and message history are stored in SQLite, so sessions persist and a finished run can be replayed.
@@ -31,13 +31,6 @@ I built it in 2026 with coding agents: a React frontend and a FastAPI/Python bac
 ## Status
 
 Tiny Stories is a portfolio project, not a validated consumer product. The play loop works, but whether players want to replay a story or share a result is still unproven.
-
-## Tech Stack
-
-- React (TypeScript)
-- FastAPI (Python)
-- Pydantic
-- SQLite
 
 ## Links
 

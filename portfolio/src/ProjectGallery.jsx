@@ -106,7 +106,7 @@ function GalleryRoom({project, index, lang}) {
         {project.features.map(feature =>
           <details key={feature[0]}><summary>{feature[languageIndex]}</summary><p>{feature[2 + languageIndex]}</p></details>
         )}
-        <small>{project.stack}{project.license && <> · <a href={project.license.url} target="_blank" rel="noopener noreferrer">{project.license.spdx} {zh ? '许可' : 'license'}</a></>}</small>
+        <small>{project.stack}{project.license && <>{project.stack ? ' · ' : ''}<a href={project.license.url} target="_blank" rel="noopener noreferrer">{project.license.spdx} {zh ? '许可' : 'license'}</a></>}</small>
         {project.illustration && <img className="gallery-room__keeper" src={project.illustration.src}
           width={project.illustration.width} height={project.illustration.height} alt="" loading="lazy" decoding="async" />}
       </div>
@@ -133,7 +133,7 @@ export function ProjectGallery({lang}) {
   return (
     <section ref={scope} id="work" className="project-gallery" aria-labelledby="work-title">
       <header className="project-gallery__index">
-        <h2 id="work-title" tabIndex={-1} data-section-heading>{zh ? '精选作品' : 'Selected work'}</h2>
+        <h2 id="work-title" tabIndex={-1} data-section-heading>{zh ? '项目' : 'Projects'}</h2>
         <nav aria-label={zh ? '跳转到项目' : 'Jump to a project'}>
           {galleryProjects.map(project =>
             <a key={project.id} href={`#project-${project.id}`} onClick={followSection}>{project.title}</a>
