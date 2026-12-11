@@ -10,7 +10,7 @@ tags: ["Profile", "UCSD", "Agent Evaluation", "Test Automation"]
 
 ## 基本信息
 
-- 加州大学圣地亚哥分校，数学-计算机科学本科，预计 2027 年 6 月毕业
+- 加州大学圣地亚哥分校，数学-计算机科学本科，预计 2027 年 3 月毕业
 - GPA 3.952；8 个学季获 Provost Honors
 - 来自上海
 

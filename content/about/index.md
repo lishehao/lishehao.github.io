@@ -10,7 +10,7 @@ Most of what I have worked on comes back to one habit: looking for the part of a
 
 ## Snapshot
 
-- University of California, San Diego, B.S. Mathematics-Computer Science, expected June 2027
+- University of California, San Diego, B.S. Mathematics-Computer Science, expected March 2027
 - GPA 3.952; Provost Honors in 8 quarters
 - From Shanghai, China
 
